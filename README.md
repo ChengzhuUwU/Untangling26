@@ -380,16 +380,19 @@ uv run --no-sync python PythonBindings/tests/test_thingi10k_rigid_untangling.py 
 
 ## Acknowledgments
 
-Thanks to [Xudong](https://rullec.github.io/) for guidance, and to the [LuisaCompute](https://github.com/LuisaGroup/LuisaCompute) community for development support.
+Special thanks to [Xudong](https://rullec.github.io/) for his guidance and to the [LuisaCompute](https://github.com/LuisaGroup/LuisaCompute) community for development support.
 
 This project builds on [LuisaComputeSimulator](https://github.com/ChengzhuUwU/LuisaComputeSimulator) and [LuisaCompute](https://github.com/LuisaGroup/LuisaCompute).
 
-Related code:
+Reference implementations (about untangling):
 - [Unreal Engine](https://github.com/EpicGames/UnrealEngine/blob/release/Engine/Source/Runtime/Experimental/Chaos/Private/Chaos/PBDTriangleMeshCollisions.cpp): EF intersection detection, and the ICM and GIA baselines.
 - [instant-mesh-intersection-repair](https://github.com/wonjongg/instant-mesh-intersection-repair): the mesh intersection repair benchmark.
 
+If you have any question, you can contact <chengzhuhe@stu.xmu.edu.cn>.
+
 ## License
 
-The source code is released under the [Apache License 2.0](LICENSE).
+The source code is released under the [Apache 2.0-NC License](LICENSE).
+Code incorporated from earlier versions of LuisaComputeSimulator remains available under the [Apache License 2.0](LICENSES/Apache-2.0.txt).
 
-For questions, contact `chengzhuhe@stu.xmu.edu.cn`.
+All new original contributions are licensed exclusively under the Apache 2.0-NC License. Previously published versions retain their original licenses. The inclusion of historical license texts does not constitute an alternative license grant for new code.
